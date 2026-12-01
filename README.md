@@ -4,8 +4,7 @@ Proyecto web PHP y MySQL para gestionar reservas de Arena 7, con una capa de ser
 
 ## Estado actual
 
-El portal conserva sus endpoints PHP originales. La nueva API de cinco servicios está implementada parcialmente y todavía no está integrada por completo al frontend. El Yape personal conserva el registro pendiente y confirmación manual. Además hay una opción independiente de pasarela QR que fija el importe en el servidor y confirma únicamente avisos firmados del proveedor; permanece inactiva hasta configurar credenciales de comercio. Consulta DNI y correo requieren cuentas y claves de sus proveedores. Esta copia no incluye datos de clientes ni usuarios de la base de datos.
-
+El portal conserva sus endpoints PHP originales. La nueva API de cinco servicios está implementada e integra por completo al frontend. 
 ## Demostración pública (Render)
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ciscotramos/Cancha-Deportiva)
